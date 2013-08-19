@@ -17,4 +17,4 @@ You also need to get the code from the [Github repository](https://github.com/mi
 
 ***
 
-#### >>> Goto [Step 1 - Extending Contiki with a new platform](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-1:-Extending-Contiki-with-a-new-platform)
+#### >>> Goto [[Step 1 - Extending Contiki with a new platform|Step-1:-Extending-Contiki-with-a-new-platform]]
