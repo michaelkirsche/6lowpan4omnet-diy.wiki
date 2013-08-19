@@ -13,6 +13,6 @@ Small changes in Contiki are necessary to use its 6LoWPAN implementation within 
 
 **Second**, you also need to disable the posting of (synchronous and asynchronous) events, as we do not use or need them:
 
-* in /contiki/core/sys/process.h:
-  * ⇒ disable/comment out  CCIF int process_post(struct process *p, process_event_t ev, void* data);
-  * ⇒ disable/comment out  CCIF void process_post_synch(struct process *p, process_event_t ev, void* data);
+* in ``/contiki/core/sys/process.h``:
+  * ⇒ disable/comment out  ``CCIF int process_post(struct process *p, process_event_t ev, void* data);``
+  * ⇒ disable/comment out  ``CCIF void process_post_synch(struct process *p, process_event_t ev, void* data);``
