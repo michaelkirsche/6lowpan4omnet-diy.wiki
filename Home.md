@@ -1,3 +1,5 @@
+# 6LoWPAN Simulation Model   Integrate It Yourself Manual #
+
 This repository hosts the "Integrate It Yourself" version of the 6LoWPAN simulation model for OMNeT++. 
 You will find information regarding the installation and configuration of the simulation model on this page. The installation is split into several parts, which should be followed as listed here.
 
