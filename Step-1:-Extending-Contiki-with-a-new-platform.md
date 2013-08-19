@@ -17,4 +17,4 @@ You will find a makefile (``Makefile.omnetpp``) and a configuration file (``cont
 
 ***
 
-#### >>> Goto [Step 2 - Adjusting Contiki](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-2:-Adjust-Contiki)
+#### >>> Goto [[Step 2 - Adjusting Contiki|Step-2:-Adjust-Contiki]]
