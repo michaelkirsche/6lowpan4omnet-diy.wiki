@@ -1,1 +1,0 @@
-Welcome to the 6lowpan4omnet-diy wiki!
