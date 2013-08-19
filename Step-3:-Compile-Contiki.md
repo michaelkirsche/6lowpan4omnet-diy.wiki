@@ -7,4 +7,4 @@ You are now ready to compile Contiki:
 
 ***
 
-#### >>> Goto [Step 4 - Integrate 6LoWPAN into INET / INETMANET](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-4:-Integrate-6LoWPAN-into-INET-or-INETMANET)
+#### >>> Goto [[Step 4 - Integrate 6LoWPAN into INET / INETMANET|Step-4:-Integrate-6LoWPAN-into-INET-or-INETMANET]]
