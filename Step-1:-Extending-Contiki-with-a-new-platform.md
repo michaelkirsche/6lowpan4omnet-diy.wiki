@@ -14,3 +14,7 @@ You will find a makefile (``Makefile.omnetpp``) and a configuration file (``cont
  * ``#define SICSLOWPAN_CONF_MAX_ADDR_CONTEXTS`` (e.g.) ``100`` (required for HC06 compression)
  * ``#define NETSTACK_CONF_MAC omnet_mac_driver``
  * ``#define NETSTACK_CONF_NETWORK sicslowpan_driver``
+
+***
+
+#### >>> Goto [Step 2 - Adjusting Contiki](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-2:-Adjust-Contiki)
