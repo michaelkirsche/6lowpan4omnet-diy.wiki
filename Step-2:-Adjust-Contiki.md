@@ -19,4 +19,4 @@ Small changes in Contiki are necessary to use its 6LoWPAN implementation within 
 
 ***
 
-#### >>> Goto [Step 3 - Compile Contiki](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-3:-Compile-Contiki)
+#### >>> Goto [[Step 3 - Compile Contiki|Step-3:-Compile-Contiki]]
