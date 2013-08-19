@@ -29,4 +29,4 @@ If INET/INETMANET compiles without errors, you are ready to set up a 6LoWPAN sim
 
 ***
 
-#### >>> Goto [Step 5 - Set up an example network](/michaelkirsche/6lowpan4omnet-diy/wiki/Step-5:-Set-up-an-example-network)
+#### >>> Goto [[Step 5 - Set up an example network|Step-5:-Set-up-an-example-network]]
