@@ -1,5 +1,3 @@
-# 6LoWPAN Simulation Model - Frequently Asked Questions #
-
 If you have any unanswered questions regarding the installation and use of the model or if you find errors or something missing in the description, feel free to [raise an issue](https://github.com/michaelkirsche/6lowpan4omnet-diy/issues) or contact me.
 
 ***
