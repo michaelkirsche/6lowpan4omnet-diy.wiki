@@ -5,3 +5,4 @@
 * **[[Step 3: Compile Contiki|Step-3:-Compile-Contiki]]**
 * **[[Step 4: Integrate in INET/INETMANET|Step-4:-Integrate-6LoWPAN-into-INET-or-INETMANET]]**
 * **[[Step 5: Set up an example network|Step-5:-Set-up-an-example-network]]**
+* **[[Frequently Asked Questions (FAQ)|FAQ]]**

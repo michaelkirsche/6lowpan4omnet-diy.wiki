@@ -21,9 +21,9 @@ The next step is to integrate the 6LoWPAN wrapper into INET/INETMANET and link/c
 3. recompile INET/INETMANET's makefiles (``make makefiles``),
 4. compile INET/INETMANET (``make all``).
 
-* _**Optional:**_ Start the OMNeT++ Eclipse IDE, open the INET project, and deselect features that you do not use (to speed up the build process). The following list of features must be left enabled: _TCP common, TCP INET, IPv4 and IPv6 protocol, UDP protocol_. Other recommend features are _Mobility, Radio,_ and the _according examples_.
+* _**Optional:**_ Start the OMNeT++ Eclipse IDE, open the INET project, and deselect features that you do not use (to speed up the build process). The following list of features **must be left enabled**: _TCP common, TCP INET, IPv4 and IPv6 protocol, UDP protocol_. Other recommend features are _Mobility, Radio,_ and the _according examples_.
      
-* **_Important:_** If you want to use INETMANET to combine 6LoWPAN with IEEE 802.15.4, remember to include the IEEE 802.15.4 code when building INETMANET. Refer to ``README.INETMANET`` (hint: use ``make makeall`` when building the makefiles) or simply include the 802.15.4 code in the project features. As INETMANET 2.0 has yet some unresolved problems with project feature dependencies, you need to enable more features for the 6LoWPAN module and according examples: _TCP, IPv4, IPv6, UDP, Ethernet, PPP, MPLS, OSPFv2, MANET routing, Mobility, Radio, 802.11a/b/g/e (infrastructure/adhoc), 802.11a/b/g/e (mesh networking), 802.15.4 code_.
+* **_Important:_** If you want to use INETMANET to combine 6LoWPAN with IEEE 802.15.4, remember to include the IEEE 802.15.4 code when building INETMANET. Refer to ``README.INETMANET`` (hint: use ``make makeall`` when building the makefiles) or simply include the 802.15.4 code in the project features. As INETMANET 2.0 has yet some unresolved problems with project feature dependencies, you **must enable the following features and according examples**: _TCP Common, TCP INET, IPv4, INET Examples, IPv6, UDP, Ethernet, PPP, MPLS, OSPFv2, MANET routing, Mobility, Radio, 802.11a/b/g/e (infrastructure/adhoc), wireless examples, 802.15.4 code, 802.11a/b/g/e (mesh networking)_.
 
 If INET/INETMANET compiles without errors, you are ready to set up a 6LoWPAN simulation.
 
