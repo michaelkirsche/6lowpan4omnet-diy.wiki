@@ -10,3 +10,6 @@ You will find information regarding the installation and configuration of the si
 * [[Step 4: Integrate in INET/INETMANET|Step-4:-Integrate-6LoWPAN-into-INET-or-INETMANET]]
 * [[Step 5: Set up an example network|Step-5:-Set-up-an-example-network]]
 * [[Frequently Asked Questions (FAQ)|FAQ]]
+
+If you want to start with already prepared versions of Contiki and INETMANET-2.0, please take a look [[_Clone it Yourself_|https://www-rnks.informatik.tu-cottbus.de/en/node/1445]] manual for instructions on cloning and using two already prepared repositories to simulate 6LoWPAN.
+
