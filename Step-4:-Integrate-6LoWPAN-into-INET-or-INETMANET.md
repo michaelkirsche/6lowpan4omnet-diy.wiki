@@ -14,16 +14,16 @@ The next step is to integrate the 6LoWPAN wrapper into INET/INETMANET and link/c
 
 **Fourth**, while the source code for the 6LoWPAN wrapper is now included in INET/INETMANET, you must also include the module in the actual network layer of an IPv6 host. Go to INET/INETMANET's nodes directory (e.g., ``/inet/src/nodes/ipv6``) and adjust the ``NetworkLayer6.ned`` file. Refer to the provided source code for an example integration for INET or INETMANET.
 
-**Afterwards**, you are ready to compile INET/INETMANET with the 6LoWPAN wrapper and Contiki's header files. Follow these steps:
+**Afterwards**, you are ready to compile INET/INETMANET with the 6LoWPAN wrapper and Contiki's header files. 
 
-1. change to INET/INETMANET root dir,
-2. clean INET/INETMANET (``make cleanall``),
-3. recompile INET/INETMANET's makefiles (``make makefiles``),
-4. compile INET/INETMANET (``make all``).
+1. **Start** the OMNeT++ Eclipse IDE. 
+2. **Open** the INET/INETMANET project.
+3. **Select** necessary features and deselect features that you do not use (to speed up the build process). 
+  - The following list of features **must be enabled** for **INET**: _TCP common, TCP INET, IPv4 and IPv6 protocol, UDP protocol_. Other recommend features are _Mobility, Radio,_ and the _according examples_.
+  - The following list of features **must be enabled** for **INETMANET**: _TCP Common, TCP INET, IPv4, INET Examples, IPv6, UDP, Ethernet, PPP, MPLS, OSPFv2, MANET routing, Mobility, Radio, 802.11a/b/g/e (infrastructure/adhoc), wireless examples, 802.15.4 code, 802.11a/b/g/e (mesh networking)_.
+  - **BEWARE** that you must not enable _xMIPv6_ as it breaks hybrid hosts with wireless and wired interfaces.
 
-* _**Optional:**_ Start the OMNeT++ Eclipse IDE, open the INET project, and deselect features that you do not use (to speed up the build process). The following list of features **must be left enabled**: _TCP common, TCP INET, IPv4 and IPv6 protocol, UDP protocol_. Other recommend features are _Mobility, Radio,_ and the _according examples_.
-     
-* **_Important:_** If you want to use INETMANET to combine 6LoWPAN with IEEE 802.15.4, remember to include the IEEE 802.15.4 code when building INETMANET. Refer to ``README.INETMANET`` (hint: use ``make makeall`` when building the makefiles) or simply include the 802.15.4 code in the project features. As INETMANET 2.0 has yet some unresolved problems with project feature dependencies, you **must enable the following features and according examples**: _TCP Common, TCP INET, IPv4, INET Examples, IPv6, UDP, Ethernet, PPP, MPLS, OSPFv2, MANET routing, Mobility, Radio, 802.11a/b/g/e (infrastructure/adhoc), wireless examples, 802.15.4 code, 802.11a/b/g/e (mesh networking)_.
+You can also compile INET/INETMANET manually on the shell (```make cleanall```, ```make makefiles``` and ```make all```). But you might run into troubles with INETMANET and its _xMIPv6_ module as described above. The recommended way is to use the Eclipse IDE, disable _xMIPv6_ and compile INETMANET afterwards.
 
 If INET/INETMANET compiles without errors, you are ready to set up a 6LoWPAN simulation.
 
