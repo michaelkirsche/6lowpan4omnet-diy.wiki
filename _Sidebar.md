@@ -1,4 +1,4 @@
-* **[[Home|6lowpan4omnet-diy/wiki]]**
+* **[[Home|]]**
 * **[[Step 0: Prerequisites|Step-0:-Prerequisites]]**
 * **[[Step 1: A new platform for Contiki|Step-1:-Extending-Contiki-with-a-new-platform]]**
 * **[[Step 2: Adjust Contiki|Step-2:-Adjust-Contiki]]**
