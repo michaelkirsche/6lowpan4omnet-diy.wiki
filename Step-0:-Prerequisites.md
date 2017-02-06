@@ -5,7 +5,7 @@ You may need to download and install the following components and packages, depe
  * [INET](http://inet.omnetpp.org/) (tested with v2.0, v2.1 and v2.2)
  * [INETMANET](https://github.com/aarizaq/inetmanet-2.0)  (tested with v2.0)
 
-Remember that INETMANET is just a branch of INET with additional models and protocols for wireless communication. If you want to use 6LoWPAN with IEEE 802.15.4 support, you have to include the 6LoWPAN module in INETMANET or use [our own IEEE 802.15.4 simulation model for INET](https://www-rnks.informatik.tu-cottbus.de/en/node/1443) for example!
+Remember that INETMANET is just a branch of INET with additional models and protocols for wireless communication. If you want to use 6LoWPAN with IEEE 802.15.4 support, you have to include the 6LoWPAN module in INETMANET or use [our own IEEE 802.15.4 simulation model for INET](https://github.com/michaelkirsche/IEEE802154INET-Standalone) for example!
 
 You also need to get the code from the [Github repository](https://github.com/michaelkirsche/6lowpan4omnet-diy) of the 6LoWPAN model (check the Github page for other clone URLs). You can acquire it in two ways:
 
