@@ -60,4 +60,4 @@ If INET/INETMANET compiles without errors, you are ready to set up a 6LoWPAN sim
 Example simulation scenarios are provided in the release for convenient use with INET/INETMANET.  
 Take a look at these examples (located e.g., under `/examples/wpan/sixlowpan`) for further information of how to include and use 6LoWPAN in your own simulations.
 
-If you have any questions regarding the installation and use of the model or if you find errors or something missing in the description, please feel free to write an email the authors (michael.kirsche(at)b-tu.de).
+If you have any questions regarding the installation and use of the model or if you find errors or something missing in the description, please create [an issue at the Github repository](https://github.com/michaelkirsche/6lowpan4omnet-diy/issues) or contact the authors via Github.
